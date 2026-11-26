@@ -451,12 +451,6 @@ const TASKS = [
     sum: "Un message envoyé hors ligne reste « Sending… » après sa livraison : il passe à envoyé dès que Firestore le confirme.",
     todo: ["Utiliser <code>ChatMessage.pending</code> (de <code>hasPendingWrites</code>) dans <code>TeamChatViewModel.show()</code>", "Un échec d'un autre type remet toujours le message dans le brouillon", "Test dans <code>TeamChatViewModelTest</code> : <code>Unavailable</code>, puis le message confirmé"],
     note: "", deps: [], after: [], wires: [], imgs: [], figma: null },
-  { n: 745, code: "T5", who: "liam", est: 60, prio: "P1", story: null, short: "« Write the message »",
-    title: "Remove or wire \"Write the message\" on the Overview",
-    sum: "Le bouton de l'Overview orga ne fait rien depuis M1. L'équipe choisit : retirer la carte (A) ou ouvrir General pour annoncer (B).",
-    todo: ["Écrire le choix de l'équipe dans l'issue", "A : retirer <code>NotificationCard</code>, ses strings et ses tests", "B : ouvrir General avec l'option annonce déjà active", "Mettre à jour le Figma : garder l'option choisie"],
-    note: "<code>OrganizerOverviewScreen.kt</code> est aussi touché par #615 et #612.",
-    deps: [], after: [], wires: [], imgs: [], figma: "3400-9362" },
 
   // Mattia · shifts et non-lus
   { n: 601, code: "T6", who: "mattia", est: 120, prio: "P0", story: 502, short: "Change my shifts",
@@ -506,7 +500,7 @@ const TASKS = [
     title: "Show the organizer Overview's missions one day at a time, with who is on each",
     sum: "Reporté du sprint 7. L'Overview orga montre les missions jour par jour, avec qui est sur chacune.",
     todo: ["Les noms des personnes assignées (<code>UserRepository.displayNames</code>)", "Chaque carte : titre, horaire, équipe, compteur, une puce par personne, le statut", "Le bandeau « No schedule yet » tant que personne n'est assigné"],
-    note: "<code>OrganizerOverviewScreen.kt</code> est aussi touché par #745 et #612.",
+    note: "<code>OrganizerOverviewScreen.kt</code> est aussi touché par #612.",
     deps: [], after: [], wires: [], imgs: [], figma: "1993-6090" },
   { n: 684, code: "T15", who: "luigi", est: 240, prio: "P0", story: 590, short: "Accepter les conditions",
     title: "Ask new users to accept the terms at sign-in",
@@ -665,7 +659,7 @@ const SHARED = [
   { file: "MembershipRequestRepository", text: "Deux listeners puis les suppressions : rebase sur le premier mergé.", order: [[738], [739, 689]] },
   { file: "MembershipRequestVM", text: "Le listener d'abord, puis le découpage.", order: [[738], [743]] },
   { file: "AddMissionViewModel", text: "Découper validate d'abord : les deux changements du formulaire sont plus simples ensuite.", order: [[742], [746], [747]] },
-  { file: "OrganizerOverviewScreen.kt", text: "Trois petites parties : celui qui merge en second rebase.", order: [[615, 745, 612]] },
+  { file: "OrganizerOverviewScreen.kt", text: "Deux petites parties : celui qui merge en second rebase.", order: [[615, 612]] },
   { file: "firestore.rules", text: "Blocs séparés : rebase sur le premier mergé.", order: [[692, 684, 689]] },
 ];
 
